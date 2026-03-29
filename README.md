@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Rox<br>💻 Computer Science student | Full-Stack (MERN) Developer in progress<br>🚀 Learning by building real-world projects and breaking things until they work<br>🧠 Interested in web development, problem-solving, and system design<br>🌱 Currently improving JavaScript, React, Node.js, MongoDB & core CS fundamentals<br>📌 Goal: become a strong, independent developer who actually understands how
+👋 Hi, I’m Ritik Kumar Singh<br>💻 Computer Science student | Full-Stack (MERN) Developer in progress<br>🚀 Learning by building real-world projects and breaking things until they work<br>🧠 Interested in web development, problem-solving, and system design<br>🌱 Currently improving JavaScript, React, Node.js, MongoDB & core CS fundamentals<br>📌 Goal: become a strong, independent developer who actually understands how
 
 
 ## 🌐 Socials:
